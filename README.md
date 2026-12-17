@@ -1,3 +1,4 @@
+![Priyadharshini GitHub Banner](https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00d4ff&height=250&section=header&text=PRIYADHARSHINI&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=DATA%20ANALYST%20%7C%20AI%20%26%20ML%20STUDENT&descSize=18&descColor=ffffff&descAlignY=65)
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142E,50:102D54,100:00C9FF&height=250&section=header&text=PRIYADHARSHINI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ANALYST%20%7C%20AI%20%26%20ML%20STUDENT&descSize=18&descColor=00E5FF&descAlignY=65" width="100%">
