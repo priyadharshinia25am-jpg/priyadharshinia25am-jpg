@@ -1,119 +1,147 @@
-# 👋 Hi, I'm Priyadharshini
+<div align="center">
 
-### 💻 CSE (AI & ML) Student | AI/ML Enthusiast | Developer
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:19103D,100:007BFF&height=250&section=header&text=PRIYADHARSHINI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ANALYST%20%7C%20AI%20%26%20ML%20ENGINEER&descSize=19&descColor=00D9FF&descAlignY=65" width="100%"/>
 
-I am a 2nd-year engineering student interested in **Artificial Intelligence, Machine Learning, Full-Stack Development, and Cloud Technologies**.
+<br>
 
-I enjoy building practical projects and learning by developing real-world solutions.
+# **HELLO, WORLD! 👋**
 
----
+### **I TURN DATA INTO MEANINGFUL INSIGHTS.**
 
-## 🚀 What I'm Working On
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=DATA+ANALYSIS+%7C+DATA+VISUALIZATION;POWER+BI+%7C+TABLEAU+%7C+PYTHON;LEARNING.+BUILDING.+ANALYZING." />
 
-* 🤖 AI-powered applications
-* 🌐 Full-Stack Web Development
-* 📊 Data Science & Machine Learning
-* 🏭 AI-Powered Industrial Approval & Compliance Assistant
-* 📚 StudyFlow AI
+<br>
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=priyadharshinia25am-jpg&style=for-the-badge&color=blueviolet)
 
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-`C` `C++` `Python` `Java` `SQL`
-
-### 🌐 Web Development
-
-`HTML` `CSS` `JavaScript`
-
-### 🤖 AI / ML
-
-`Python` `Machine Learning` `Data Analysis` `RAG` `AI Agents`
-
-### 🔧 Tools & Platforms
-
-`Git` `GitHub` `VS Code` `Google Colab` `MySQL` `Power BI`
+</div>
 
 ---
 
-## 📌 Projects
+# **01 / ABOUT ME**
 
-### 🏭 Team Sync
+**I'M PRIYADHARSHINI.**
 
-**AI-Powered Industrial Approval & Compliance Assistant**
+A Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about data analytics, visualization and discovering insights hidden within data.
 
-A platform designed to help entrepreneurs identify government approvals, required documents, departments, schemes, and compliance requirements.
-
-### 📚 StudyFlow AI
-
-**AI-Based Intelligent Study Planner**
-
-A study-planning platform designed to help students organize subjects, schedules, and learning progress.
-
-### 💰 Expense Tracker
-
-**Personal Expense Management Application**
-
-An application for recording and managing personal expenses.
+- **EDUCATION:** Computer Science Engineering – AI & ML
+- **INTEREST:** Data Analytics & Business Intelligence
+- **DASHBOARD TOOLS:** Power BI & Tableau
+- **PROGRAMMING:** Python & SQL
+- **DATA HANDLING:** Pandas & NumPy
+- **CURRENT GOAL:** Building practical data analytics projects and strengthening technical skills.
 
 ---
 
-## 🌱 Currently Learning
+# **02 / TECH STACK**
 
-* Data Structures & Algorithms
-* Machine Learning
-* Full-Stack Development
-* Cloud Computing
-* AI Agents
-* RAG & LLM Applications
+### **DATA ANALYTICS**
 
----
+<p align="left">
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-## 📊 GitHub Stats
+### **PROGRAMMING & DATABASE**
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=priyadharshinia25am-jpg&show_icons=true&theme=radical&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharshinia25am-jpg&layout=compact&theme=radical&hide_border=true" />
+<p align="left">
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+### **PYTHON LIBRARIES**
+
+<p align="left">
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### **DEVELOPMENT TOOLS**
+
+<p align="left">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# **03 / FEATURED PROJECTS**
 
-<p align="center">
+### **01 — POWER BI PROJECTS**
 
-<a href="https://github.com/priyadharshinia25am-jpg/team_sync">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=priyadharshinia25am-jpg&repo=team_sync&theme=radical&hide_border=true" />
-</a>
+| PROJECT | TECHNOLOGY |
+|:---|:---|
+| **Stock Analysis Dashboard** | Power BI |
+| **Sales Analysis Dashboard** | Power BI |
+| **Student Analysis Dashboard** | Power BI |
 
-<a href="https://github.com/priyadharshinia25am-jpg/expense_tracker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=priyadharshinia25am-jpg&repo=expense_tracker&theme=radical&hide_border=true" />
-</a>
+### **02 — TABLEAU PROJECTS**
 
-</p>
+| PROJECT | TECHNOLOGY |
+|:---|:---|
+| **Student Analysis Dashboard** | Tableau |
+
+### **03 — PYTHON PROJECTS**
+
+| PROJECT AREA | TECHNOLOGY |
+|:---|:---|
+| **Data Cleaning** | Python, Pandas |
+| **Data Analysis** | Python, NumPy |
+| **Data Visualization** | Python, Matplotlib |
+
+<br>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-00C9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/priyadharshinia25am-jpg/Data-Analytics-Portfolio)
+
+</div>
 
 ---
 
-## 💡 My Goal
+# **04 / GITHUB STATISTICS**
 
-> Learn continuously, build practical solutions, and grow as an AI/ML developer.
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyadharshinia25am-jpg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00D9FF&icon_color=9D50BB&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharshinia25am-jpg&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00D9FF&text_color=FFFFFF"/>
+
+<br><br>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=priyadharshinia25am-jpg&theme=tokyonight&hide_border=true&background=050505&ring=00D9FF&fire=9D50BB&currStreakLabel=00D9FF"/>
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+# **05 / CURRENT FOCUS**
 
-<p align="center">
+- **PYTHON:** Improving data manipulation and analysis.
+- **SQL:** Practising queries and database operations.
+- **POWER BI:** Creating interactive dashboards.
+- **TABLEAU:** Improving visualization and storytelling.
+- **PROJECTS:** Working with practical datasets.
+
+---
+
+# **06 / CONNECT WITH ME**
+
+<div align="center">
 
 <a href="https://github.com/priyadharshinia25am-jpg">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+<br><br>
 
----
+### **THINK. ANALYZE. VISUALIZE.**
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-</p>
+**Turning raw data into powerful insights.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007BFF,50:19103D,100:050505&height=130&section=footer" width="100%"/>
+
+</div>
