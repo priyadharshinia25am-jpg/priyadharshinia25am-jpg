@@ -1,168 +1,179 @@
 <div align="center">
 
-<<img src="./profile-design.png" width="100%" alt="Priyadharshini Data Analyst GitHub Profile"/>
+# **PRIYADHARSHINI**
 
-# PRIYADHARSHINI
+### **ASPIRING DATA ANALYST | CSE – AI & ML**
 
-### DATA ANALYST | AI & ML STUDENT
+**TURNING DATA INTO MEANINGFUL INSIGHTS.**
 
-**Turning Data into Meaningful Insights.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-00C9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyadharshinia25am-jpg)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/priyadharshinia25am-jpg)
+[![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
 
 </div>
 
 ---
 
-## 👩‍💻 ABOUT ME
+# **01 | ABOUT ME**
 
-I'm Priyadharshini, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+I'm **Priyadharshini**, a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**.
 
-I enjoy exploring data, building intelligent solutions and transforming information into valuable insights.
+I am interested in transforming raw data into meaningful insights through data analysis, visualization and intelligent applications.
 
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 📈 Experienced with Power BI and Tableau projects.
-- 🐍 Exploring Python, SQL and data science.
-- 🤖 Interested in AI-powered applications.
-
----
-
-## 🤝 CONNECT WITH ME
-
-- Always open to collaboration and learning opportunities.
-- Interested in Data Analytics, AI and Business Intelligence.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/priyadharshinia25am-jpg)
+- **EDUCATION:** CSE – Artificial Intelligence & Machine Learning
+- **INTERESTS:** Data Analytics, Business Intelligence and AI
+- **DASHBOARD TOOLS:** Power BI and Tableau
+- **PROGRAMMING:** Python and SQL
+- **GOAL:** Build practical solutions using data and technology.
 
 ---
 
-## 🔭 CURRENTLY WORKING ON
+# **02 | TECHNICAL SKILLS**
 
-- Power BI dashboards and data analysis.
-- Tableau data visualization.
-- Python data cleaning and analysis.
-- AI-powered applications.
-- Real-world data analytics projects.
+### **DATA ANALYTICS**
 
----
+![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-## 🌱 CURRENTLY LEARNING
+### **PROGRAMMING & DATA LIBRARIES**
 
-- Python for Data Analysis
-- SQL and Database Management
-- Pandas and NumPy
-- Exploratory Data Analysis
-- Statistics and Machine Learning
-- Data Visualization and Storytelling
-
----
-
-## 💻 TECH STACK
-
-**Data Analytics**
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-**Programming & Libraries**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Tools**
+### **DEVELOPMENT TOOLS**
 
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Google Colab](https://img.shields.io/badge/GOOGLE_COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Jupyter](https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-# 🚀 MY PROJECTS
+# **03 | FEATURED PROJECTS**
 
-### 🏭 01. Team Sync
-**AI-Powered Industrial Approval & Compliance Assistant**
+### **🏭 01. TEAM SYNC**
 
-A platform helping entrepreneurs identify government approvals, required documents, departments, schemes and compliance requirements.
+**AI-POWERED INDUSTRIAL APPROVAL & COMPLIANCE ASSISTANT**
 
-`AI` `Full-Stack Development` `Industrial Compliance`
+A platform designed to help entrepreneurs identify government approvals, required documents, departments, schemes and compliance requirements.
 
-### 📚 02. StudyFlow AI
-**AI-Based Intelligent Study Planner**
+**Focus:** AI | Industrial Compliance | Full-Stack Development
 
-An intelligent study-planning platform that helps students organize subjects, manage schedules and track learning progress.
+---
 
-`AI` `Student Productivity` `Smart Planning`
+### **📚 02. STUDYFLOW AI**
 
-### 💰 03. Expense Tracker
-**Personal Expense Management Application**
+**AI-BASED INTELLIGENT STUDY PLANNER**
+
+An intelligent study-planning platform that helps students organize subjects, manage schedules and monitor learning progress.
+
+**Focus:** AI | Student Productivity | Smart Planning
+
+---
+
+### **💰 03. EXPENSE TRACKER**
+
+**PERSONAL EXPENSE MANAGEMENT APPLICATION**
 
 An application for recording, organizing and managing personal expenses.
 
-`Expense Management` `Financial Tracking`
+**Focus:** Expense Management | Financial Tracking
 
-### 📧 04. AI Email Priority Agent
-**AI-Powered Email Prioritization**
+---
 
-An AI-based application designed to identify and prioritize important emails for more efficient inbox management.
+### **📧 04. AI EMAIL PRIORITY AGENT**
 
-`AI` `Email Automation`
+**AI-POWERED EMAIL PRIORITIZATION**
 
-### 🤖 05. EchoX AI Digital Twin
-**AI-Powered Industrial Predictive Maintenance System**
+An intelligent application designed to identify and prioritize important emails for efficient inbox management.
 
-An intelligent system that analyzes industrial motor sound signals to detect faults, monitor machine health and provide insights through an interactive dashboard.
+**Focus:** Artificial Intelligence | Email Automation
 
-**Features**
-- AI-based motor fault detection
+---
+
+### **🤖 05. ECHOX AI DIGITAL TWIN**
+
+**AI-POWERED INDUSTRIAL PREDICTIVE MAINTENANCE SYSTEM**
+
+An AI-powered system that analyzes industrial motor sound signals to detect faults, monitor machine health and provide insights through an interactive dashboard.
+
+**KEY FEATURES**
+- Motor fault detection
 - Audio signal analysis
 - Machine health prediction
 - Interactive dashboard
 - Predictive maintenance
 
-**Technologies:** Python, Streamlit, Librosa, Scikit-learn, NumPy and Pandas.
+**TECHNOLOGIES:** Python | Streamlit | Librosa | Scikit-learn | NumPy | Pandas
 
-`Machine Learning` `Audio Analysis` `Industry 4.0`
+**APPLICATIONS:** Smart Manufacturing | Industry 4.0 | Industrial Automation
 
 ---
 
-## 📊 DATA ANALYTICS PROJECTS
+### **📊 06. POWER BI PROJECTS**
 
-| Project | Technology |
-|---|---|
+| PROJECT | TECHNOLOGY |
+|:---|:---|
 | Stock Analysis Dashboard | Power BI |
 | Sales Analysis Dashboard | Power BI |
 | Student Analysis Dashboard | Power BI |
+
+---
+
+### **📈 07. TABLEAU PROJECT**
+
+| PROJECT | TECHNOLOGY |
+|:---|:---|
 | Student Analysis Dashboard | Tableau |
-| Data Cleaning & Analysis | Python |
+
+---
+
+### **🐍 08. PYTHON DATA ANALYSIS**
+
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- Working with Real-World Datasets
+
+**TECHNOLOGIES:** Python | Pandas | NumPy
+
+---
+
+# **04 | CURRENTLY LEARNING**
+
+- **PYTHON:** Data Analysis and Data Manipulation
+- **SQL:** Queries and Database Management
+- **STATISTICS:** Statistical Analysis
+- **MACHINE LEARNING:** Fundamental Concepts
+- **VISUALIZATION:** Dashboard Design and Data Storytelling
+
+---
+
+# **05 | GITHUB STATISTICS**
 
 <div align="center">
 
-[![Explore Portfolio](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-00C9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/priyadharshinia25am-jpg/Data-Analytics-Portfolio)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyadharshinia25am-jpg&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharshinia25am-jpg&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
 ---
 
-## 📊 GITHUB STATISTICS
+# **06 | CONNECT WITH ME**
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=priyadharshinia25am-jpg&show_icons=true&theme=tokyonight&hide_border=true"/>
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyadharshinia25am-jpg)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharshinia25am-jpg&layout=compact&theme=tokyonight&hide_border=true"/>
+<br>
 
-</div>
+### **DATA • TECHNOLOGY • INNOVATION**
 
----
-
-<div align="center">
-
-### ✨ DATA • INSIGHTS • INNOVATION ✨
-
-**Turning ideas into solutions and data into insights.**
+**LEARN. BUILD. ANALYZE. GROW.**
 
 </div>
