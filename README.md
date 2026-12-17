@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-design.png" width="100%" alt="Priyadharshini Data Analyst GitHub Profile"/>
+<<img src="./profile-design.png" width="100%" alt="Priyadharshini Data Analyst GitHub Profile"/>
 
 # PRIYADHARSHINI
 
