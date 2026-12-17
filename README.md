@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:19103D,100:007BFF&height=250&section=header&text=PRIYADHARSHINI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ANALYST%20%7C%20AI%20%26%20ML%20ENGINEER&descSize=19&descColor=00D9FF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142E,50:102D54,100:00C9FF&height=250&section=header&text=PRIYADHARSHINI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ANALYST%20%7C%20AI%20%26%20ML%20STUDENT&descSize=18&descColor=00E5FF&descAlignY=65" width="100%">
 
+</div>
 <br>
 
 # **HELLO, WORLD! 👋**
