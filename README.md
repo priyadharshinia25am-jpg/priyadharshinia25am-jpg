@@ -53,10 +53,11 @@
 
 ### 📈 Contribution Graph
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyadharshinia25am-jpg&theme=tokyo-night&hide_border=true"/>
-</p>
+### 📈 Contribution Graph
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=priyadharshinia25am-jpg&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
 ---
 
 ### 🏆 GitHub Trophies
