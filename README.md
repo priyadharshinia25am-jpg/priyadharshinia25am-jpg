@@ -64,12 +64,13 @@
 
 ### 🏆 GitHub Achievements
 
+### 🏆 GitHub Achievements
+
 <p align="center">
   <a href="https://github.com/priyadharshinia25am-jpg?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My_Repositories-blue?style=for-the-badge&logo=github"/>
   </a>
 </p>
----
 
 ### 📫 Connect With Me
 
