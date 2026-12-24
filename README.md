@@ -60,10 +60,6 @@
 </p>
 ---
 
-### 🏆 GitHub Trophies
-
-### 🏆 GitHub Achievements
-
 ### 🏆 GitHub Achievements
 
 <p align="center">
